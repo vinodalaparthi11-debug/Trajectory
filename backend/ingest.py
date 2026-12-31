@@ -15,9 +15,9 @@ DB_PATH = ROOT / 'company_intel.db'
 CIN_PATTERN = r'^[LU][0-9]{5}[A-Z]{2}[0-9]{4}[A-Z]{3}[0-9]{6}$'
 NonEmpty = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1)]
 CIN = Annotated[str, StringConstraints(pattern=CIN_PATTERN)]
-Badge = Literal['MCA_VERIFIED', 'REPORTED_NEWS', 'ESTIMATED', 'MISSING']
+Badge = Literal['MCA_VERIFIED', 'REPORTED_NEWS', 'ESTIMATED', 'MISSING', 'FILING_REPORTED', 'FLAGGED']
 Unit = Literal['rupees', 'lakhs', 'crores']
-CATEGORY = Literal['INCORPORATION','LAUNCH','FAILED_PRODUCT','PIVOT','LAYOFFS','DIRECTOR_CHANGE','FUNDING','ACQUISITION','OTHER']
+CATEGORY = Literal['INCORPORATION','LAUNCH','FAILED_PRODUCT','PIVOT','LAYOFFS','DIRECTOR_CHANGE','FUNDING','ACQUISITION','OTHER','ACCOUNTS','ANNUAL_RETURN','LOAN_REGISTERED','LOAN_REPAID','SHARE_ALLOTMENT']
 MULTIPLIER = {'rupees': 1, 'lakhs': 100_000, 'crores': 10_000_000}
 
 class StrictRecord(BaseModel):
@@ -28,7 +28,7 @@ class Company(StrictRecord):
     legal_name: NonEmpty
     brand_name: NonEmpty
     domain: NonEmpty | None = None
-    current_status: Literal['ACTIVE','ACQUIRED','STRUCK_OFF','DORMANT']
+    current_status: Literal['ACTIVE','ACQUIRED','STRUCK_OFF','DORMANT','UNKNOWN']
     is_fictional: Literal[True]
 
     @field_validator('is_fictional', mode='before')
@@ -193,7 +193,11 @@ if __name__ == '__main__':
     parser.add_argument('--db', type=Path, default=DB_PATH)
     args = parser.parse_args()
     try:
-        count = ingest(args.files or sorted((ROOT/'data').glob('*.json')), args.db)
+        if args.files:
+            count = ingest(args.files, args.db)
+        else:
+            from import_filings import rebuild_assigned
+            count = rebuild_assigned(ROOT/'raw'/'filings.json', args.db)
         print(f'Imported {count} fictional company snapshot(s) into {args.db}')
     except (ValidationError, ValueError, OSError, sqlite3.Error) as exc:
         parser.exit(1, f'Import rejected: {exc}\n')

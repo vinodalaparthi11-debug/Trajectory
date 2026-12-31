@@ -1,0 +1,1172 @@
+{
+  "company": {
+    "cin": "U00000ZZ2016PTC999999",
+    "legal_name": "Tarangini Packaging Private Limited",
+    "brand_name": "Tarangini Packaging",
+    "domain": null,
+    "current_status": "UNKNOWN",
+    "is_fictional": true,
+    "is_primary": true,
+    "cin_is_placeholder": true
+  },
+  "data_disclaimer": "Fictional company and filings; recorded values are not verified MCA data. CIN is a local demo key when absent in the source.",
+  "financials": [
+    {
+      "id": 1,
+      "cin": "U00000ZZ2016PTC999999",
+      "fiscal_year": "2016-17",
+      "revenue_inr": 1840000,
+      "profit_inr": -310000,
+      "confidence_badge": "FILING_REPORTED",
+      "footnote_caveat": null,
+      "source_id": "S1014",
+      "source_quote": "{\n  \"id\": \"S1014\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2017-10-28\",\n  \"financial_year\": \"2016-17\",\n  \"unit\": \"rupees\",\n  \"revenue\": 1840000,\n  \"profit\": -310000\n}",
+      "filed_on": "2017-10-28",
+      "fy_label": "FY17",
+      "revenue_inr_cr": 0.184,
+      "profit_inr_cr": -0.031,
+      "profit_margin_pct": -16.85,
+      "revenue_yoy_pct": null,
+      "raw_evidence": [
+        {
+          "input_index": 2,
+          "source_id": "S1014",
+          "normalized_date": "2017-10-28",
+          "record": {
+            "id": "S1014",
+            "form": "Accounts",
+            "filed": "2017-10-28",
+            "financial_year": "2016-17",
+            "unit": "rupees",
+            "revenue": 1840000,
+            "profit": -310000
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "cin": "U00000ZZ2016PTC999999",
+      "fiscal_year": "2017-18",
+      "revenue_inr": 9640000,
+      "profit_inr": 410000,
+      "confidence_badge": "FILING_REPORTED",
+      "footnote_caveat": null,
+      "source_id": "S1042",
+      "source_quote": "{\n  \"id\": \"S1042\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2018-10-30\",\n  \"financial_year\": \"2017-18\",\n  \"unit\": \"lakhs\",\n  \"revenue\": 96.4,\n  \"profit\": 4.1\n}",
+      "filed_on": "2018-10-30",
+      "fy_label": "FY18",
+      "revenue_inr_cr": 0.964,
+      "profit_inr_cr": 0.041,
+      "profit_margin_pct": 4.25,
+      "revenue_yoy_pct": 423.91,
+      "raw_evidence": [
+        {
+          "input_index": 4,
+          "source_id": "S1042",
+          "normalized_date": "2018-10-30",
+          "record": {
+            "id": "S1042",
+            "form": "Accounts",
+            "filed": "2018-10-30",
+            "financial_year": "2017-18",
+            "unit": "lakhs",
+            "revenue": 96.4,
+            "profit": 4.1
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "cin": "U00000ZZ2016PTC999999",
+      "fiscal_year": "2018-19",
+      "revenue_inr": 21470000,
+      "profit_inr": 1820000,
+      "confidence_badge": "FILING_REPORTED",
+      "footnote_caveat": null,
+      "source_id": "S1081",
+      "source_quote": "{\n  \"id\": \"S1081\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2019-10-29\",\n  \"financial_year\": \"2018-19\",\n  \"unit\": \"lakhs\",\n  \"revenue\": 214.7,\n  \"profit\": 18.2\n}",
+      "filed_on": "2019-10-29",
+      "fy_label": "FY19",
+      "revenue_inr_cr": 2.147,
+      "profit_inr_cr": 0.182,
+      "profit_margin_pct": 8.48,
+      "revenue_yoy_pct": 122.72,
+      "raw_evidence": [
+        {
+          "input_index": 7,
+          "source_id": "S1081",
+          "normalized_date": "2019-10-29",
+          "record": {
+            "id": "S1081",
+            "form": "Accounts",
+            "filed": "29/10/2019",
+            "financial_year": "2018-19",
+            "unit": "lakhs",
+            "revenue": 214.7,
+            "profit": 18.2
+          }
+        },
+        {
+          "input_index": 8,
+          "source_id": "S1081",
+          "normalized_date": "2019-10-29",
+          "record": {
+            "id": "S1081",
+            "form": "Accounts",
+            "filed": "2019-10-29",
+            "financial_year": "2018-19",
+            "unit": "lakhs",
+            "revenue": 214.7,
+            "profit": 18.2
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "cin": "U00000ZZ2016PTC999999",
+      "fiscal_year": "2019-20",
+      "revenue_inr": 19830000,
+      "profit_inr": -2260000,
+      "confidence_badge": "FILING_REPORTED",
+      "footnote_caveat": null,
+      "source_id": "S1129",
+      "source_quote": "{\n  \"id\": \"S1129\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2021-01-12\",\n  \"financial_year\": \"2019-20\",\n  \"unit\": \"lakhs\",\n  \"revenue\": 198.3,\n  \"profit\": -22.6\n}",
+      "filed_on": "2021-01-12",
+      "fy_label": "FY20",
+      "revenue_inr_cr": 1.983,
+      "profit_inr_cr": -0.226,
+      "profit_margin_pct": -11.4,
+      "revenue_yoy_pct": -7.64,
+      "raw_evidence": [
+        {
+          "input_index": 10,
+          "source_id": "S1129",
+          "normalized_date": "2021-01-12",
+          "record": {
+            "id": "S1129",
+            "form": "Accounts",
+            "filed": "2021-01-12",
+            "financial_year": "2019-20",
+            "unit": "lakhs",
+            "revenue": 198.3,
+            "profit": -22.6
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "cin": "U00000ZZ2016PTC999999",
+      "fiscal_year": "2020-21",
+      "revenue_inr": null,
+      "profit_inr": null,
+      "confidence_badge": "MISSING",
+      "footnote_caveat": "No Accounts filing provided.",
+      "source_id": null,
+      "source_quote": null,
+      "filed_on": null,
+      "fy_label": "FY21",
+      "revenue_inr_cr": null,
+      "profit_inr_cr": null,
+      "profit_margin_pct": null,
+      "revenue_yoy_pct": null,
+      "raw_evidence": []
+    },
+    {
+      "id": 6,
+      "cin": "U00000ZZ2016PTC999999",
+      "fiscal_year": "2021-22",
+      "revenue_inr": 41290000,
+      "profit_inr": 2980000,
+      "confidence_badge": "FILING_REPORTED",
+      "footnote_caveat": "Explicit revised filing S1171 supersedes S1166 for the same FY. Both are retained.",
+      "source_id": "S1171",
+      "source_quote": "{\n  \"id\": \"S1171\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2022-12-15\",\n  \"financial_year\": \"2021-22\",\n  \"unit\": \"lakhs\",\n  \"revenue\": 412.9,\n  \"profit\": 29.8,\n  \"note\": \"Revised\"\n}",
+      "filed_on": "2022-12-15",
+      "fy_label": "FY22",
+      "revenue_inr_cr": 4.129,
+      "profit_inr_cr": 0.298,
+      "profit_margin_pct": 7.22,
+      "revenue_yoy_pct": null,
+      "raw_evidence": [
+        {
+          "input_index": 14,
+          "source_id": "S1171",
+          "normalized_date": "2022-12-15",
+          "record": {
+            "id": "S1171",
+            "form": "Accounts",
+            "filed": "2022-12-15",
+            "financial_year": "2021-22",
+            "unit": "lakhs",
+            "revenue": 412.9,
+            "profit": 29.8,
+            "note": "Revised"
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "cin": "U00000ZZ2016PTC999999",
+      "fiscal_year": "2022-23",
+      "revenue_inr": 63800000,
+      "profit_inr": 5400000,
+      "confidence_badge": "FILING_REPORTED",
+      "footnote_caveat": null,
+      "source_id": "S1204",
+      "source_quote": "{\n  \"id\": \"S1204\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2023-10-29\",\n  \"financial_year\": \"2022-23\",\n  \"unit\": \"crores\",\n  \"revenue\": 6.38,\n  \"profit\": 0.54\n}",
+      "filed_on": "2023-10-29",
+      "fy_label": "FY23",
+      "revenue_inr_cr": 6.38,
+      "profit_inr_cr": 0.54,
+      "profit_margin_pct": 8.46,
+      "revenue_yoy_pct": 54.52,
+      "raw_evidence": [
+        {
+          "input_index": 16,
+          "source_id": "S1204",
+          "normalized_date": "2023-10-29",
+          "record": {
+            "id": "S1204",
+            "form": "Accounts",
+            "filed": "2023-10-29",
+            "financial_year": "2022-23",
+            "unit": "crores",
+            "revenue": 6.38,
+            "profit": 0.54
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "cin": "U00000ZZ2016PTC999999",
+      "fiscal_year": "2023-24",
+      "revenue_inr": 891000,
+      "profit_inr": 77000,
+      "confidence_badge": "FLAGGED",
+      "footnote_caveat": "Source states 8.91 lakhs revenue and 0.77 lakhs profit. An extreme drop followed by rebound suggests a possible unit or reporting anomaly. Kept as filed; no correction inferred. Excluded from adjacent YoY comparisons.",
+      "source_id": "S1239",
+      "source_quote": "{\n  \"id\": \"S1239\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2024-10-30\",\n  \"financial_year\": \"2023-24\",\n  \"unit\": \"lakhs\",\n  \"revenue\": 8.91,\n  \"profit\": 0.77\n}",
+      "filed_on": "2024-10-30",
+      "fy_label": "FY24",
+      "revenue_inr_cr": 0.0891,
+      "profit_inr_cr": 0.0077,
+      "profit_margin_pct": 8.64,
+      "revenue_yoy_pct": null,
+      "raw_evidence": [
+        {
+          "input_index": 18,
+          "source_id": "S1239",
+          "normalized_date": "2024-10-30",
+          "record": {
+            "id": "S1239",
+            "form": "Accounts",
+            "filed": "2024-10-30",
+            "financial_year": "2023-24",
+            "unit": "lakhs",
+            "revenue": 8.91,
+            "profit": 0.77
+          }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "cin": "U00000ZZ2016PTC999999",
+      "fiscal_year": "2024-25",
+      "revenue_inr": 112460000,
+      "profit_inr": 10230000,
+      "confidence_badge": "FILING_REPORTED",
+      "footnote_caveat": null,
+      "source_id": "S1266",
+      "source_quote": "{\n  \"id\": \"S1266\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2025-10-30\",\n  \"financial_year\": \"2024-25\",\n  \"unit\": \"lakhs\",\n  \"revenue\": 1124.6,\n  \"profit\": 102.3\n}",
+      "filed_on": "2025-10-30",
+      "fy_label": "FY25",
+      "revenue_inr_cr": 11.246,
+      "profit_inr_cr": 1.023,
+      "profit_margin_pct": 9.1,
+      "revenue_yoy_pct": null,
+      "raw_evidence": [
+        {
+          "input_index": 19,
+          "source_id": "S1266",
+          "normalized_date": "2025-10-30",
+          "record": {
+            "id": "S1266",
+            "form": "Accounts",
+            "filed": "2025-10-30",
+            "financial_year": "2024-25",
+            "unit": "lakhs",
+            "revenue": 1124.6,
+            "profit": 102.3
+          }
+        }
+      ]
+    }
+  ],
+  "timeline_events": [
+    {
+      "id": 1,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2016-07-11",
+      "category": "INCORPORATION",
+      "title": "Company incorporated",
+      "summary": "Directors: Meera Joshi, Arvind Rao. Initial capital: ₹1 lakh.",
+      "source_id": "S1001",
+      "source_quote": "{\n  \"id\": \"S1001\",\n  \"form\": \"Incorporation\",\n  \"filed\": \"2016-07-11\",\n  \"financial_year\": null,\n  \"directors\": [\n    \"Meera Joshi\",\n    \"Arvind Rao\"\n  ],\n  \"capital_inr\": 100000\n}",
+      "raw_evidence": [
+        {
+          "input_index": 1,
+          "source_id": "S1001",
+          "normalized_date": "2016-07-11",
+          "record": {
+            "id": "S1001",
+            "form": "Incorporation",
+            "filed": "2016-07-11",
+            "financial_year": null,
+            "directors": [
+              "Meera Joshi",
+              "Arvind Rao"
+            ],
+            "capital_inr": 100000
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2017-10-28",
+      "category": "ACCOUNTS",
+      "title": "Accounts filed · 2016-17",
+      "summary": "Revenue ₹18.4 lakh; profit ₹-3.1 lakh. Used in financial chart.",
+      "source_id": "S1014",
+      "source_quote": "{\n  \"id\": \"S1014\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2017-10-28\",\n  \"financial_year\": \"2016-17\",\n  \"unit\": \"rupees\",\n  \"revenue\": 1840000,\n  \"profit\": -310000\n}",
+      "raw_evidence": [
+        {
+          "input_index": 2,
+          "source_id": "S1014",
+          "normalized_date": "2017-10-28",
+          "record": {
+            "id": "S1014",
+            "form": "Accounts",
+            "filed": "2017-10-28",
+            "financial_year": "2016-17",
+            "unit": "rupees",
+            "revenue": 1840000,
+            "profit": -310000
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2017-11-26",
+      "category": "ANNUAL_RETURN",
+      "title": "Annual return · 2016-17",
+      "summary": "2 shareholders reported.",
+      "source_id": "S1015",
+      "source_quote": "{\n  \"id\": \"S1015\",\n  \"form\": \"Annual return\",\n  \"filed\": \"2017-11-26\",\n  \"financial_year\": \"2016-17\",\n  \"shareholders\": 2\n}",
+      "raw_evidence": [
+        {
+          "input_index": 3,
+          "source_id": "S1015",
+          "normalized_date": "2017-11-26",
+          "record": {
+            "id": "S1015",
+            "form": "Annual return",
+            "filed": "2017-11-26",
+            "financial_year": "2016-17",
+            "shareholders": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2018-10-30",
+      "category": "ACCOUNTS",
+      "title": "Accounts filed · 2017-18",
+      "summary": "Revenue ₹96.4 lakh; profit ₹4.1 lakh. Used in financial chart.",
+      "source_id": "S1042",
+      "source_quote": "{\n  \"id\": \"S1042\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2018-10-30\",\n  \"financial_year\": \"2017-18\",\n  \"unit\": \"lakhs\",\n  \"revenue\": 96.4,\n  \"profit\": 4.1\n}",
+      "raw_evidence": [
+        {
+          "input_index": 4,
+          "source_id": "S1042",
+          "normalized_date": "2018-10-30",
+          "record": {
+            "id": "S1042",
+            "form": "Accounts",
+            "filed": "2018-10-30",
+            "financial_year": "2017-18",
+            "unit": "lakhs",
+            "revenue": 96.4,
+            "profit": 4.1
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2018-11-29",
+      "category": "ANNUAL_RETURN",
+      "title": "Annual return · 2017-18",
+      "summary": "2 shareholders reported.",
+      "source_id": "S1043",
+      "source_quote": "{\n  \"id\": \"S1043\",\n  \"form\": \"Annual return\",\n  \"filed\": \"2018-11-29\",\n  \"financial_year\": \"2017-18\",\n  \"shareholders\": 2\n}",
+      "raw_evidence": [
+        {
+          "input_index": 5,
+          "source_id": "S1043",
+          "normalized_date": "2018-11-29",
+          "record": {
+            "id": "S1043",
+            "form": "Annual return",
+            "filed": "2018-11-29",
+            "financial_year": "2017-18",
+            "shareholders": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2019-02-15",
+      "category": "SHARE_ALLOTMENT",
+      "title": "Shares allotted",
+      "summary": "15,000 shares; ₹45 lakh raised.",
+      "source_id": "S1077",
+      "source_quote": "{\n  \"id\": \"S1077\",\n  \"form\": \"Share allotment\",\n  \"filed\": \"2019-02-15\",\n  \"financial_year\": null,\n  \"shares\": 15000,\n  \"raised_inr\": 4500000\n}",
+      "raw_evidence": [
+        {
+          "input_index": 6,
+          "source_id": "S1077",
+          "normalized_date": "2019-02-15",
+          "record": {
+            "id": "S1077",
+            "form": "Share allotment",
+            "filed": "2019-02-15",
+            "financial_year": null,
+            "shares": 15000,
+            "raised_inr": 4500000
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2019-06-30",
+      "category": "LOAN_REPAID",
+      "title": "Loan repayment recorded",
+      "summary": "₹120 lakh to Sample Bank. Chronology is inconsistent; linkage is unconfirmed.",
+      "source_id": "S1190",
+      "source_quote": "{\n  \"id\": \"S1190\",\n  \"form\": \"Loan repaid\",\n  \"filed\": \"2019-06-30\",\n  \"financial_year\": null,\n  \"lender\": \"Sample Bank\",\n  \"amount_inr\": 12000000\n}",
+      "raw_evidence": [
+        {
+          "input_index": 15,
+          "source_id": "S1190",
+          "normalized_date": "2019-06-30",
+          "record": {
+            "id": "S1190",
+            "form": "Loan repaid",
+            "filed": "2019-06-30",
+            "financial_year": null,
+            "lender": "Sample Bank",
+            "amount_inr": 12000000
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2019-10-29",
+      "category": "ACCOUNTS",
+      "title": "Accounts filed · 2018-19",
+      "summary": "Revenue ₹214.7 lakh; profit ₹18.2 lakh. Used in financial chart.",
+      "source_id": "S1081",
+      "source_quote": "{\n  \"id\": \"S1081\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2019-10-29\",\n  \"financial_year\": \"2018-19\",\n  \"unit\": \"lakhs\",\n  \"revenue\": 214.7,\n  \"profit\": 18.2\n}",
+      "raw_evidence": [
+        {
+          "input_index": 7,
+          "source_id": "S1081",
+          "normalized_date": "2019-10-29",
+          "record": {
+            "id": "S1081",
+            "form": "Accounts",
+            "filed": "29/10/2019",
+            "financial_year": "2018-19",
+            "unit": "lakhs",
+            "revenue": 214.7,
+            "profit": 18.2
+          }
+        },
+        {
+          "input_index": 8,
+          "source_id": "S1081",
+          "normalized_date": "2019-10-29",
+          "record": {
+            "id": "S1081",
+            "form": "Accounts",
+            "filed": "2019-10-29",
+            "financial_year": "2018-19",
+            "unit": "lakhs",
+            "revenue": 214.7,
+            "profit": 18.2
+          }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2020-01-20",
+      "category": "LOAN_REGISTERED",
+      "title": "Loan registration recorded",
+      "summary": "₹120 lakh from Sample Bank. See loan chronology warning.",
+      "source_id": "S1102",
+      "source_quote": "{\n  \"id\": \"S1102\",\n  \"form\": \"Loan registered\",\n  \"filed\": \"2020-01-20\",\n  \"financial_year\": null,\n  \"lender\": \"Sample Bank\",\n  \"amount_inr\": 12000000\n}",
+      "raw_evidence": [
+        {
+          "input_index": 9,
+          "source_id": "S1102",
+          "normalized_date": "2020-01-20",
+          "record": {
+            "id": "S1102",
+            "form": "Loan registered",
+            "filed": "2020-01-20",
+            "financial_year": null,
+            "lender": "Sample Bank",
+            "amount_inr": 12000000
+          }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2020-12-02",
+      "category": "DIRECTOR_CHANGE",
+      "title": "Arvind Rao left as director",
+      "summary": "Director left filing received.",
+      "source_id": "S1130",
+      "source_quote": "{\n  \"id\": \"S1130\",\n  \"form\": \"Director left\",\n  \"filed\": \"2020-12-02\",\n  \"financial_year\": null,\n  \"name\": \"Arvind Rao\"\n}",
+      "raw_evidence": [
+        {
+          "input_index": 11,
+          "source_id": "S1130",
+          "normalized_date": "2020-12-02",
+          "record": {
+            "id": "S1130",
+            "form": "Director left",
+            "filed": "2020-12-02",
+            "financial_year": null,
+            "name": "Arvind Rao"
+          }
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2020-12-02",
+      "category": "DIRECTOR_CHANGE",
+      "title": "Farah Khan joined as director",
+      "summary": "Director joined filing received.",
+      "source_id": "S1131",
+      "source_quote": "{\n  \"id\": \"S1131\",\n  \"form\": \"Director joined\",\n  \"filed\": \"2020-12-02\",\n  \"financial_year\": null,\n  \"name\": \"Farah Khan\"\n}",
+      "raw_evidence": [
+        {
+          "input_index": 12,
+          "source_id": "S1131",
+          "normalized_date": "2020-12-02",
+          "record": {
+            "id": "S1131",
+            "form": "Director joined",
+            "filed": "2020-12-02",
+            "financial_year": null,
+            "name": "Farah Khan"
+          }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2021-01-12",
+      "category": "ACCOUNTS",
+      "title": "Accounts filed · 2019-20",
+      "summary": "Revenue ₹198.3 lakh; profit ₹-22.6 lakh. Used in financial chart.",
+      "source_id": "S1129",
+      "source_quote": "{\n  \"id\": \"S1129\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2021-01-12\",\n  \"financial_year\": \"2019-20\",\n  \"unit\": \"lakhs\",\n  \"revenue\": 198.3,\n  \"profit\": -22.6\n}",
+      "raw_evidence": [
+        {
+          "input_index": 10,
+          "source_id": "S1129",
+          "normalized_date": "2021-01-12",
+          "record": {
+            "id": "S1129",
+            "form": "Accounts",
+            "filed": "2021-01-12",
+            "financial_year": "2019-20",
+            "unit": "lakhs",
+            "revenue": 198.3,
+            "profit": -22.6
+          }
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2022-10-27",
+      "category": "ACCOUNTS",
+      "title": "Accounts filed · 2021-22",
+      "summary": "Revenue ₹402.9 lakh; profit ₹31.5 lakh. Superseded by the explicitly revised filing; not counted twice.",
+      "source_id": "S1166",
+      "source_quote": "{\n  \"id\": \"S1166\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2022-10-27\",\n  \"financial_year\": \"2021-22\",\n  \"unit\": \"lakhs\",\n  \"revenue\": 402.9,\n  \"profit\": 31.5\n}",
+      "raw_evidence": [
+        {
+          "input_index": 13,
+          "source_id": "S1166",
+          "normalized_date": "2022-10-27",
+          "record": {
+            "id": "S1166",
+            "form": "Accounts",
+            "filed": "2022-10-27",
+            "financial_year": "2021-22",
+            "unit": "lakhs",
+            "revenue": 402.9,
+            "profit": 31.5
+          }
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2022-12-15",
+      "category": "ACCOUNTS",
+      "title": "Revised accounts filed · 2021-22",
+      "summary": "Revenue ₹412.9 lakh; profit ₹29.8 lakh. Used in financial chart.",
+      "source_id": "S1171",
+      "source_quote": "{\n  \"id\": \"S1171\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2022-12-15\",\n  \"financial_year\": \"2021-22\",\n  \"unit\": \"lakhs\",\n  \"revenue\": 412.9,\n  \"profit\": 29.8,\n  \"note\": \"Revised\"\n}",
+      "raw_evidence": [
+        {
+          "input_index": 14,
+          "source_id": "S1171",
+          "normalized_date": "2022-12-15",
+          "record": {
+            "id": "S1171",
+            "form": "Accounts",
+            "filed": "2022-12-15",
+            "financial_year": "2021-22",
+            "unit": "lakhs",
+            "revenue": 412.9,
+            "profit": 29.8,
+            "note": "Revised"
+          }
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2023-10-29",
+      "category": "ACCOUNTS",
+      "title": "Accounts filed · 2022-23",
+      "summary": "Revenue ₹638 lakh; profit ₹54 lakh. Used in financial chart.",
+      "source_id": "S1204",
+      "source_quote": "{\n  \"id\": \"S1204\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2023-10-29\",\n  \"financial_year\": \"2022-23\",\n  \"unit\": \"crores\",\n  \"revenue\": 6.38,\n  \"profit\": 0.54\n}",
+      "raw_evidence": [
+        {
+          "input_index": 16,
+          "source_id": "S1204",
+          "normalized_date": "2023-10-29",
+          "record": {
+            "id": "S1204",
+            "form": "Accounts",
+            "filed": "2023-10-29",
+            "financial_year": "2022-23",
+            "unit": "crores",
+            "revenue": 6.38,
+            "profit": 0.54
+          }
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2023-11-28",
+      "category": "ANNUAL_RETURN",
+      "title": "Annual return · 2022-23",
+      "summary": "5 shareholders reported.",
+      "source_id": "S1205",
+      "source_quote": "{\n  \"id\": \"S1205\",\n  \"form\": \"Annual return\",\n  \"filed\": \"2023-11-28\",\n  \"financial_year\": \"2022-23\",\n  \"shareholders\": 5\n}",
+      "raw_evidence": [
+        {
+          "input_index": 17,
+          "source_id": "S1205",
+          "normalized_date": "2023-11-28",
+          "record": {
+            "id": "S1205",
+            "form": "Annual return",
+            "filed": "2023-11-28",
+            "financial_year": "2022-23",
+            "shareholders": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2024-10-30",
+      "category": "ACCOUNTS",
+      "title": "Accounts filed · 2023-24",
+      "summary": "Revenue ₹8.91 lakh; profit ₹0.77 lakh. Used in financial chart.",
+      "source_id": "S1239",
+      "source_quote": "{\n  \"id\": \"S1239\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2024-10-30\",\n  \"financial_year\": \"2023-24\",\n  \"unit\": \"lakhs\",\n  \"revenue\": 8.91,\n  \"profit\": 0.77\n}",
+      "raw_evidence": [
+        {
+          "input_index": 18,
+          "source_id": "S1239",
+          "normalized_date": "2024-10-30",
+          "record": {
+            "id": "S1239",
+            "form": "Accounts",
+            "filed": "2024-10-30",
+            "financial_year": "2023-24",
+            "unit": "lakhs",
+            "revenue": 8.91,
+            "profit": 0.77
+          }
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "cin": "U00000ZZ2016PTC999999",
+      "event_date": "2025-10-30",
+      "category": "ACCOUNTS",
+      "title": "Accounts filed · 2024-25",
+      "summary": "Revenue ₹1,124.6 lakh; profit ₹102.3 lakh. Used in financial chart.",
+      "source_id": "S1266",
+      "source_quote": "{\n  \"id\": \"S1266\",\n  \"form\": \"Accounts\",\n  \"filed\": \"2025-10-30\",\n  \"financial_year\": \"2024-25\",\n  \"unit\": \"lakhs\",\n  \"revenue\": 1124.6,\n  \"profit\": 102.3\n}",
+      "raw_evidence": [
+        {
+          "input_index": 19,
+          "source_id": "S1266",
+          "normalized_date": "2025-10-30",
+          "record": {
+            "id": "S1266",
+            "form": "Accounts",
+            "filed": "2025-10-30",
+            "financial_year": "2024-25",
+            "unit": "lakhs",
+            "revenue": 1124.6,
+            "profit": 102.3
+          }
+        }
+      ]
+    }
+  ],
+  "revenue_gaps": [
+    "2020-21"
+  ],
+  "failure_tracks": [],
+  "data_issues": [
+    {
+      "fiscal_year": null,
+      "type": "IDENTITY_MISSING",
+      "handling": "The supplied file has no CIN or current company status. The app uses a deliberately non-registry demo key (ZZ state placeholder) and leaves status unknown.",
+      "source_ids": [],
+      "raw_evidence": []
+    },
+    {
+      "fiscal_year": "2018-19",
+      "type": "DATE_NORMALIZED",
+      "handling": "S1081: '29/10/2019' was parsed as 2019-10-29 using DD/MM/YYYY; the original is retained.",
+      "source_ids": [
+        "S1081"
+      ],
+      "raw_evidence": [
+        {
+          "input_index": 7,
+          "source_id": "S1081",
+          "normalized_date": "2019-10-29",
+          "record": {
+            "id": "S1081",
+            "form": "Accounts",
+            "filed": "29/10/2019",
+            "financial_year": "2018-19",
+            "unit": "lakhs",
+            "revenue": 214.7,
+            "profit": 18.2
+          }
+        },
+        {
+          "input_index": 8,
+          "source_id": "S1081",
+          "normalized_date": "2019-10-29",
+          "record": {
+            "id": "S1081",
+            "form": "Accounts",
+            "filed": "2019-10-29",
+            "financial_year": "2018-19",
+            "unit": "lakhs",
+            "revenue": 214.7,
+            "profit": 18.2
+          }
+        }
+      ]
+    },
+    {
+      "fiscal_year": "2018-19",
+      "type": "DUPLICATE_FILING",
+      "handling": "S1081 occurs twice with identical values after date normalization. Counted once; both originals remain available.",
+      "source_ids": [
+        "S1081"
+      ],
+      "raw_evidence": [
+        {
+          "input_index": 7,
+          "source_id": "S1081",
+          "normalized_date": "2019-10-29",
+          "record": {
+            "id": "S1081",
+            "form": "Accounts",
+            "filed": "29/10/2019",
+            "financial_year": "2018-19",
+            "unit": "lakhs",
+            "revenue": 214.7,
+            "profit": 18.2
+          }
+        },
+        {
+          "input_index": 8,
+          "source_id": "S1081",
+          "normalized_date": "2019-10-29",
+          "record": {
+            "id": "S1081",
+            "form": "Accounts",
+            "filed": "2019-10-29",
+            "financial_year": "2018-19",
+            "unit": "lakhs",
+            "revenue": 214.7,
+            "profit": 18.2
+          }
+        }
+      ]
+    },
+    {
+      "fiscal_year": null,
+      "type": "UNIT_NORMALIZATION",
+      "handling": "Accounts use rupees, lakhs and crores. Converted the declared units to whole INR using ×1, ×100,000 and ×10,000,000 respectively. Original units remain visible.",
+      "source_ids": [
+        "S1014",
+        "S1042",
+        "S1081",
+        "S1129",
+        "S1166",
+        "S1171",
+        "S1204",
+        "S1239",
+        "S1266"
+      ],
+      "raw_evidence": [
+        {
+          "input_index": 2,
+          "source_id": "S1014",
+          "normalized_date": "2017-10-28",
+          "record": {
+            "id": "S1014",
+            "form": "Accounts",
+            "filed": "2017-10-28",
+            "financial_year": "2016-17",
+            "unit": "rupees",
+            "revenue": 1840000,
+            "profit": -310000
+          }
+        },
+        {
+          "input_index": 4,
+          "source_id": "S1042",
+          "normalized_date": "2018-10-30",
+          "record": {
+            "id": "S1042",
+            "form": "Accounts",
+            "filed": "2018-10-30",
+            "financial_year": "2017-18",
+            "unit": "lakhs",
+            "revenue": 96.4,
+            "profit": 4.1
+          }
+        },
+        {
+          "input_index": 7,
+          "source_id": "S1081",
+          "normalized_date": "2019-10-29",
+          "record": {
+            "id": "S1081",
+            "form": "Accounts",
+            "filed": "29/10/2019",
+            "financial_year": "2018-19",
+            "unit": "lakhs",
+            "revenue": 214.7,
+            "profit": 18.2
+          }
+        },
+        {
+          "input_index": 8,
+          "source_id": "S1081",
+          "normalized_date": "2019-10-29",
+          "record": {
+            "id": "S1081",
+            "form": "Accounts",
+            "filed": "2019-10-29",
+            "financial_year": "2018-19",
+            "unit": "lakhs",
+            "revenue": 214.7,
+            "profit": 18.2
+          }
+        },
+        {
+          "input_index": 10,
+          "source_id": "S1129",
+          "normalized_date": "2021-01-12",
+          "record": {
+            "id": "S1129",
+            "form": "Accounts",
+            "filed": "2021-01-12",
+            "financial_year": "2019-20",
+            "unit": "lakhs",
+            "revenue": 198.3,
+            "profit": -22.6
+          }
+        },
+        {
+          "input_index": 13,
+          "source_id": "S1166",
+          "normalized_date": "2022-10-27",
+          "record": {
+            "id": "S1166",
+            "form": "Accounts",
+            "filed": "2022-10-27",
+            "financial_year": "2021-22",
+            "unit": "lakhs",
+            "revenue": 402.9,
+            "profit": 31.5
+          }
+        },
+        {
+          "input_index": 14,
+          "source_id": "S1171",
+          "normalized_date": "2022-12-15",
+          "record": {
+            "id": "S1171",
+            "form": "Accounts",
+            "filed": "2022-12-15",
+            "financial_year": "2021-22",
+            "unit": "lakhs",
+            "revenue": 412.9,
+            "profit": 29.8,
+            "note": "Revised"
+          }
+        },
+        {
+          "input_index": 16,
+          "source_id": "S1204",
+          "normalized_date": "2023-10-29",
+          "record": {
+            "id": "S1204",
+            "form": "Accounts",
+            "filed": "2023-10-29",
+            "financial_year": "2022-23",
+            "unit": "crores",
+            "revenue": 6.38,
+            "profit": 0.54
+          }
+        },
+        {
+          "input_index": 18,
+          "source_id": "S1239",
+          "normalized_date": "2024-10-30",
+          "record": {
+            "id": "S1239",
+            "form": "Accounts",
+            "filed": "2024-10-30",
+            "financial_year": "2023-24",
+            "unit": "lakhs",
+            "revenue": 8.91,
+            "profit": 0.77
+          }
+        },
+        {
+          "input_index": 19,
+          "source_id": "S1266",
+          "normalized_date": "2025-10-30",
+          "record": {
+            "id": "S1266",
+            "form": "Accounts",
+            "filed": "2025-10-30",
+            "financial_year": "2024-25",
+            "unit": "lakhs",
+            "revenue": 1124.6,
+            "profit": 102.3
+          }
+        }
+      ]
+    },
+    {
+      "fiscal_year": "2021-22",
+      "type": "REVISED_ACCOUNTS",
+      "handling": "Explicit revised filing S1171 supersedes S1166 for the same FY. Both are retained. Revenue changed from 402.9 to 412.9 lakh; profit from 31.5 to 29.8 lakh.",
+      "source_ids": [
+        "S1166",
+        "S1171"
+      ],
+      "raw_evidence": [
+        {
+          "input_index": 13,
+          "source_id": "S1166",
+          "normalized_date": "2022-10-27",
+          "record": {
+            "id": "S1166",
+            "form": "Accounts",
+            "filed": "2022-10-27",
+            "financial_year": "2021-22",
+            "unit": "lakhs",
+            "revenue": 402.9,
+            "profit": 31.5
+          }
+        },
+        {
+          "input_index": 14,
+          "source_id": "S1171",
+          "normalized_date": "2022-12-15",
+          "record": {
+            "id": "S1171",
+            "form": "Accounts",
+            "filed": "2022-12-15",
+            "financial_year": "2021-22",
+            "unit": "lakhs",
+            "revenue": 412.9,
+            "profit": 29.8,
+            "note": "Revised"
+          }
+        }
+      ]
+    },
+    {
+      "fiscal_year": "2023-24",
+      "type": "SUSPICIOUS_UNIT",
+      "handling": "Source states 8.91 lakhs revenue and 0.77 lakhs profit. An extreme drop followed by rebound suggests a possible unit or reporting anomaly. Kept as filed; no correction inferred. Excluded from adjacent YoY comparisons.",
+      "source_ids": [
+        "S1204",
+        "S1239",
+        "S1266"
+      ],
+      "raw_evidence": [
+        {
+          "input_index": 16,
+          "source_id": "S1204",
+          "normalized_date": "2023-10-29",
+          "record": {
+            "id": "S1204",
+            "form": "Accounts",
+            "filed": "2023-10-29",
+            "financial_year": "2022-23",
+            "unit": "crores",
+            "revenue": 6.38,
+            "profit": 0.54
+          }
+        },
+        {
+          "input_index": 18,
+          "source_id": "S1239",
+          "normalized_date": "2024-10-30",
+          "record": {
+            "id": "S1239",
+            "form": "Accounts",
+            "filed": "2024-10-30",
+            "financial_year": "2023-24",
+            "unit": "lakhs",
+            "revenue": 8.91,
+            "profit": 0.77
+          }
+        },
+        {
+          "input_index": 19,
+          "source_id": "S1266",
+          "normalized_date": "2025-10-30",
+          "record": {
+            "id": "S1266",
+            "form": "Accounts",
+            "filed": "2025-10-30",
+            "financial_year": "2024-25",
+            "unit": "lakhs",
+            "revenue": 1124.6,
+            "profit": 102.3
+          }
+        }
+      ]
+    },
+    {
+      "fiscal_year": null,
+      "type": "LOAN_CHRONOLOGY",
+      "handling": "Repayment S1190 (2019-06-30) precedes a matching lender/amount registration S1102 (2020-01-20). Kept both in filing-date order; cannot confirm they concern the same loan or infer an outstanding balance.",
+      "source_ids": [
+        "S1190",
+        "S1102"
+      ],
+      "raw_evidence": [
+        {
+          "input_index": 9,
+          "source_id": "S1102",
+          "normalized_date": "2020-01-20",
+          "record": {
+            "id": "S1102",
+            "form": "Loan registered",
+            "filed": "2020-01-20",
+            "financial_year": null,
+            "lender": "Sample Bank",
+            "amount_inr": 12000000
+          }
+        },
+        {
+          "input_index": 15,
+          "source_id": "S1190",
+          "normalized_date": "2019-06-30",
+          "record": {
+            "id": "S1190",
+            "form": "Loan repaid",
+            "filed": "2019-06-30",
+            "financial_year": null,
+            "lender": "Sample Bank",
+            "amount_inr": 12000000
+          }
+        }
+      ]
+    },
+    {
+      "fiscal_year": "2020-21",
+      "type": "REVENUE_GAP",
+      "handling": "Keep null and break the chart line; no zero fill or invented citation."
+    }
+  ],
+  "raw_record_count": 19,
+  "unique_filing_count": 18
+}
