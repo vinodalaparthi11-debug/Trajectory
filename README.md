@@ -87,7 +87,7 @@ The local app runs FastAPI + SQLite. GitHub Pages is static hosting, so the incl
 4. Open Actions > Deploy Trajectory to GitHub Pages and run the workflow if needed.
 5. Use the deployment URL from the successful workflow. Usually https://YOUR_USERNAME.github.io/trajectory/. Open it in an incognito window without signing in to verify access.
 
-The .github/workflows/pages.yml file regenerates the canonical database and static JSON on each push, tests the backend, builds React and deploys. The frontend/dist folder is supplied in the ZIP for fast preview but is ignored by Git; the workflow builds it anew. See SUBMISSION_GUIDE.md for chats and video.
+The .github/workflows/pages.yml file regenerates the canonical database and static JSON on each push, tests the backend, builds React and deploys. The frontend/dist folder is supplied in the ZIP for fast preview but is ignored by Git; the workflow builds it anew.
 
 ## Updating the supplied source
 
