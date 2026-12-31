@@ -1,0 +1,101 @@
+{
+  "company": {
+    "cin": "U62010TG2019PTC900001",
+    "legal_name": "Neelrekha Systems Private Limited",
+    "brand_name": "Neelrekha",
+    "domain": "neelrekha.example",
+    "current_status": "ACTIVE",
+    "is_fictional": true
+  },
+  "financials": [
+    {
+      "fiscal_year": "2020-21",
+      "unit": "lakhs",
+      "revenue": 42,
+      "profit": -12,
+      "confidence_badge": "MCA_VERIFIED",
+      "footnote_caveat": null,
+      "source_id": "NR-F2021",
+      "filed_on": "2021-10-20",
+      "source_quote": "Fictional mca_verified record: revenue 42 lakhs; profit -12 lakhs."
+    },
+    {
+      "fiscal_year": "2021-22",
+      "unit": "rupees",
+      "revenue": null,
+      "profit": null,
+      "confidence_badge": "MISSING",
+      "footnote_caveat": "No accounts record available in the fictional source set.",
+      "source_id": null,
+      "source_quote": null,
+      "filed_on": null
+    },
+    {
+      "fiscal_year": "2022-23",
+      "unit": "crores",
+      "revenue": 1.25,
+      "profit": -0.18,
+      "confidence_badge": "MCA_VERIFIED",
+      "footnote_caveat": null,
+      "source_id": "NR-F2023",
+      "filed_on": "2023-10-20",
+      "source_quote": "Fictional mca_verified record: revenue 1.25 crores; profit -0.18 crores."
+    },
+    {
+      "fiscal_year": "2023-24",
+      "unit": "crores",
+      "revenue": 2.4,
+      "profit": 0.28,
+      "confidence_badge": "MCA_VERIFIED",
+      "footnote_caveat": "Revenue includes ₹30 lakh of one-time migration services; recurring revenue is not separately disclosed.",
+      "source_id": "NR-F2024",
+      "filed_on": "2024-10-20",
+      "source_quote": "Fictional mca_verified record: revenue 2.4 crores; profit 0.28 crores."
+    },
+    {
+      "fiscal_year": "2024-25",
+      "unit": "crores",
+      "revenue": 3.1,
+      "profit": null,
+      "confidence_badge": "ESTIMATED",
+      "footnote_caveat": "Fictional management estimate; not an audited filing. Profit not disclosed.",
+      "source_id": "NR-F2025",
+      "filed_on": "2025-10-20",
+      "source_quote": "Fictional estimated record: revenue 3.1 crores; profit not disclosed crores."
+    }
+  ],
+  "timeline_events": [
+    {
+      "event_date": "2019-08-12",
+      "category": "INCORPORATION",
+      "title": "Company incorporated",
+      "summary": "Founded in Hyderabad to build workflow software.",
+      "source_id": "NR-E01",
+      "source_quote": "The company was incorporated on 12 August 2019 to develop workflow software."
+    },
+    {
+      "event_date": "2020-11-06",
+      "category": "LAUNCH",
+      "title": "DeskFlow launched",
+      "summary": "Launched an office scheduling product.",
+      "source_id": "NR-E02",
+      "source_quote": "DeskFlow was launched for office scheduling."
+    },
+    {
+      "event_date": "2022-06-30",
+      "category": "FAILED_PRODUCT",
+      "title": "DeskFlow discontinued",
+      "summary": "The original product was closed after weak adoption.",
+      "source_id": "NR-E03",
+      "source_quote": "DeskFlow was discontinued owing to limited customer adoption."
+    },
+    {
+      "event_date": "2022-09-15",
+      "category": "PIVOT",
+      "title": "Shift to logistics software",
+      "summary": "Focused on logistics workflow automation.",
+      "source_id": "NR-E04",
+      "source_quote": "The company shifted its product focus to logistics workflow automation."
+    }
+  ]
+}

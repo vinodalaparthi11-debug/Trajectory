@@ -1,0 +1,28 @@
+{
+  "companies": [
+    {
+      "cin": "U62010KA2020PTC900002",
+      "legal_name": "Dhruva Vistara Analytics Private Limited",
+      "brand_name": "Dhruva Vistara",
+      "domain": "dhruvavistara.example",
+      "current_status": "ACTIVE",
+      "is_fictional": true
+    },
+    {
+      "cin": "U62010TG2019PTC900001",
+      "legal_name": "Neelrekha Systems Private Limited",
+      "brand_name": "Neelrekha",
+      "domain": "neelrekha.example",
+      "current_status": "ACTIVE",
+      "is_fictional": true
+    },
+    {
+      "cin": "U62010MH2020PTC900003",
+      "legal_name": "Varnabyte Cloud Private Limited",
+      "brand_name": "Varnabyte",
+      "domain": "varnabyte.example",
+      "current_status": "ACTIVE",
+      "is_fictional": true
+    }
+  ]
+}

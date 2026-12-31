@@ -1,0 +1,101 @@
+{
+  "company": {
+    "cin": "U62010MH2020PTC900003",
+    "legal_name": "Varnabyte Cloud Private Limited",
+    "brand_name": "Varnabyte",
+    "domain": "varnabyte.example",
+    "current_status": "ACTIVE",
+    "is_fictional": true
+  },
+  "financials": [
+    {
+      "fiscal_year": "2020-21",
+      "unit": "lakhs",
+      "revenue": 15,
+      "profit": -8,
+      "confidence_badge": "MCA_VERIFIED",
+      "footnote_caveat": null,
+      "source_id": "VB-F2021",
+      "filed_on": "2021-10-20",
+      "source_quote": "Fictional mca_verified record: revenue 15 lakhs; profit -8 lakhs."
+    },
+    {
+      "fiscal_year": "2021-22",
+      "unit": "lakhs",
+      "revenue": 22,
+      "profit": -4,
+      "confidence_badge": "MCA_VERIFIED",
+      "footnote_caveat": null,
+      "source_id": "VB-F2022",
+      "filed_on": "2022-10-20",
+      "source_quote": "Fictional mca_verified record: revenue 22 lakhs; profit -4 lakhs."
+    },
+    {
+      "fiscal_year": "2022-23",
+      "unit": "crores",
+      "revenue": 0.48,
+      "profit": 0.03,
+      "confidence_badge": "MCA_VERIFIED",
+      "footnote_caveat": null,
+      "source_id": "VB-F2023",
+      "filed_on": "2023-10-20",
+      "source_quote": "Fictional mca_verified record: revenue 0.48 crores; profit 0.03 crores."
+    },
+    {
+      "fiscal_year": "2023-24",
+      "unit": "rupees",
+      "revenue": null,
+      "profit": null,
+      "confidence_badge": "MISSING",
+      "footnote_caveat": "Fictional records omit this financial year.",
+      "source_id": null,
+      "source_quote": null,
+      "filed_on": null
+    },
+    {
+      "fiscal_year": "2024-25",
+      "unit": "crores",
+      "revenue": 1.05,
+      "profit": 0.15,
+      "confidence_badge": "MCA_VERIFIED",
+      "footnote_caveat": "Includes setup fees; subscription-only revenue not disclosed.",
+      "source_id": "VB-F2025",
+      "filed_on": "2025-10-20",
+      "source_quote": "Fictional mca_verified record: revenue 1.05 crores; profit 0.15 crores."
+    }
+  ],
+  "timeline_events": [
+    {
+      "event_date": "2020-04-30",
+      "category": "INCORPORATION",
+      "title": "Company incorporated",
+      "summary": "Founded as a cloud tools startup.",
+      "source_id": "VB-E01",
+      "source_quote": "The company was incorporated on 30 April 2020."
+    },
+    {
+      "event_date": "2021-08-14",
+      "category": "LAUNCH",
+      "title": "CloudMeter launched",
+      "summary": "Launched a cloud cost dashboard.",
+      "source_id": "VB-E02",
+      "source_quote": "CloudMeter launched as a cloud cost monitoring dashboard."
+    },
+    {
+      "event_date": "2022-12-05",
+      "category": "FAILED_PRODUCT",
+      "title": "CloudMeter retired",
+      "summary": "The standalone dashboard was retired.",
+      "source_id": "VB-E03",
+      "source_quote": "The company retired CloudMeter after a strategic review."
+    },
+    {
+      "event_date": "2023-01-18",
+      "category": "PIVOT",
+      "title": "Managed cloud automation",
+      "summary": "Repositioned around managed cloud automation.",
+      "source_id": "VB-E04",
+      "source_quote": "The business repositioned its offering towards managed cloud automation."
+    }
+  ]
+}

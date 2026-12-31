@@ -1,0 +1,101 @@
+{
+  "company": {
+    "cin": "U62010KA2020PTC900002",
+    "legal_name": "Dhruva Vistara Analytics Private Limited",
+    "brand_name": "Dhruva Vistara",
+    "domain": "dhruvavistara.example",
+    "current_status": "ACTIVE",
+    "is_fictional": true
+  },
+  "financials": [
+    {
+      "fiscal_year": "2020-21",
+      "unit": "rupees",
+      "revenue": 1200000,
+      "profit": -850000,
+      "confidence_badge": "MCA_VERIFIED",
+      "footnote_caveat": null,
+      "source_id": "DV-F2021",
+      "filed_on": "2021-10-20",
+      "source_quote": "Fictional mca_verified record: revenue 1200000 rupees; profit -850000 rupees."
+    },
+    {
+      "fiscal_year": "2021-22",
+      "unit": "lakhs",
+      "revenue": 34,
+      "profit": -5,
+      "confidence_badge": "MCA_VERIFIED",
+      "footnote_caveat": null,
+      "source_id": "DV-F2022",
+      "filed_on": "2022-10-20",
+      "source_quote": "Fictional mca_verified record: revenue 34 lakhs; profit -5 lakhs."
+    },
+    {
+      "fiscal_year": "2022-23",
+      "unit": "rupees",
+      "revenue": null,
+      "profit": null,
+      "confidence_badge": "MISSING",
+      "footnote_caveat": "No accounts record supplied.",
+      "source_id": null,
+      "source_quote": null,
+      "filed_on": null
+    },
+    {
+      "fiscal_year": "2023-24",
+      "unit": "lakhs",
+      "revenue": 85,
+      "profit": 8,
+      "confidence_badge": "MCA_VERIFIED",
+      "footnote_caveat": "Includes a one-time analytics implementation project.",
+      "source_id": "DV-F2024",
+      "filed_on": "2024-10-20",
+      "source_quote": "Fictional mca_verified record: revenue 85 lakhs; profit 8 lakhs."
+    },
+    {
+      "fiscal_year": "2024-25",
+      "unit": "crores",
+      "revenue": 1.2,
+      "profit": 0.11,
+      "confidence_badge": "ESTIMATED",
+      "footnote_caveat": "Fictional management projection; not audited.",
+      "source_id": "DV-F2025",
+      "filed_on": "2025-10-20",
+      "source_quote": "Fictional estimated record: revenue 1.2 crores; profit 0.11 crores."
+    }
+  ],
+  "timeline_events": [
+    {
+      "event_date": "2020-05-20",
+      "category": "INCORPORATION",
+      "title": "Company incorporated",
+      "summary": "Started an analytics business.",
+      "source_id": "DV-E01",
+      "source_quote": "The company was incorporated on 20 May 2020."
+    },
+    {
+      "event_date": "2021-05-04",
+      "category": "LAUNCH",
+      "title": "RetailLens launched",
+      "summary": "Launched a retail analytics platform.",
+      "source_id": "DV-E02",
+      "source_quote": "RetailLens was launched for independent retailers."
+    },
+    {
+      "event_date": "2023-02-10",
+      "category": "FAILED_PRODUCT",
+      "title": "RetailLens closed",
+      "summary": "The company discontinued the platform.",
+      "source_id": "DV-E03",
+      "source_quote": "RetailLens was discontinued after renewal rates remained low."
+    },
+    {
+      "event_date": "2023-07-22",
+      "category": "PIVOT",
+      "title": "Enterprise analytics services",
+      "summary": "Moved towards enterprise analytics projects.",
+      "source_id": "DV-E04",
+      "source_quote": "The company refocused on enterprise analytics implementation."
+    }
+  ]
+}
